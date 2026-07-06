@@ -1097,12 +1097,6 @@
 		)
 	)
 	(junction
-		(at 63.5 85.09)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "11c0f707-40b8-4f59-a918-2acc8b85912d")
-	)
-	(junction
 		(at 91.44 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1137,6 +1131,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "97386852-9077-45af-b45e-5f730d3fca70")
+	)
+	(junction
+		(at 63.5 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9788841c-d064-45f0-b7cf-6e7c86fc1490")
 	)
 	(junction
 		(at 168.91 86.36)
@@ -1192,6 +1192,16 @@
 	)
 	(wire
 		(pts
+			(xy 26.67 87.63) (xy 77.47 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39ead73f-a610-4f5c-b103-673de3801d25")
+	)
+	(wire
+		(pts
 			(xy 168.91 118.11) (xy 111.76 118.11)
 		)
 		(stroke
@@ -1242,7 +1252,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 82.55) (xy 77.47 100.33)
+			(xy 77.47 87.63) (xy 77.47 100.33)
 		)
 		(stroke
 			(width 0)
@@ -1272,7 +1282,7 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 85.09) (xy 63.5 85.09)
+			(xy 26.67 85.09) (xy 63.5 85.09)
 		)
 		(stroke
 			(width 0)
@@ -1339,16 +1349,6 @@
 			(type default)
 		)
 		(uuid "ad4efd1f-4681-489e-9a7b-c87f64640b30")
-	)
-	(wire
-		(pts
-			(xy 29.21 82.55) (xy 77.47 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b554b3d9-207a-4027-84f0-9a89fa4aa480")
 	)
 	(wire
 		(pts
@@ -1434,7 +1434,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D5.0mm"
 			(at 168.91 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -1495,7 +1495,8 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x02")
-		(at 24.13 85.09 180)
+		(at 21.59 85.09 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1503,10 +1504,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "1f7b993b-761e-4c64-ac5b-6080eb6571de")
 		(property "Reference" "J1"
-			(at 24.13 76.2 0)
+			(at 21.59 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1516,7 +1516,7 @@
 			)
 		)
 		(property "Value" "Screw_Terminal_01x02"
-			(at 24.13 78.74 0)
+			(at 21.59 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1525,8 +1525,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 24.13 85.09 0)
+		(property "Footprint" "TerminalBlock_CUI:TerminalBlock_CUI_TB007-508-02_1x02_P5.08mm_Horizontal"
+			(at 21.59 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1537,7 +1537,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 24.13 85.09 0)
+			(at 21.59 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1548,7 +1548,7 @@
 			)
 		)
 		(property "Description" "Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 24.13 85.09 0)
+			(at 21.59 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1607,7 +1607,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 92.4052 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -1657,7 +1657,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 63.5 85.09 180)
+		(at 63.5 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1668,7 +1668,7 @@
 		(fields_autoplaced yes)
 		(uuid "30ac405a-eb55-47d8-a09e-a00ea4287033")
 		(property "Reference" "#FLG01"
-			(at 63.5 86.995 0)
+			(at 63.5 83.185 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1679,13 +1679,14 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 63.5 90.17 0)
+			(at 66.04 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -1845,7 +1846,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 167.132 93.98 90)
 			(hide yes)
 			(show_name no)
@@ -1927,7 +1928,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TerminalBlock_CUI:TerminalBlock_CUI_TB007-508-02_1x02_P5.08mm_Horizontal"
 			(at 257.81 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -2007,7 +2008,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
 			(at 112.395 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -2094,7 +2095,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 154.6352 97.79 0)
 			(hide yes)
 			(show_name no)
