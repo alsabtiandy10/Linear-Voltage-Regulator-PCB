@@ -1,0 +1,15 @@
+* D:\Stage-electronique\Linear-Voltage-Regulator-PCB\LTspice\Regulator 5V.asc
+V1 Vin 0 9
+XU1 Vin 0 Vout LM7805
+C1 Vin 0 330nF
+C2 Vout 0 100nF
+R1 Vout P001 470
+D1 P001 0 NSCW100
+R2 Vout 0 10
+.model D D
+.lib C:\Users\engkh\AppData\Local\LTspice\lib\cmp\standard.dio
+* .tran 10m
+.dc V1 0 12 0.01
+.lib D:\Stage-electronique\Linear-Voltage-Regulator-PCB\LTspice\regulators.lib
+.backanno
+.end
