@@ -1,0 +1,7 @@
+"Reference	Qty	Value	DNP	Exclude from BOM	Exclude from Board	Footprint	Datasheet	Description"
+"C1	1	0.33uF				Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm		Unpolarized capacitor"
+"C2	1	100nF				Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm		Unpolarized capacitor"
+"D1	1	LED_red				LED_THT:LED_D5.0mm		Light emitting diode"
+"J1,J2	2	Screw_Terminal_01x02				TerminalBlock_CUI:TerminalBlock_CUI_TB007-508-02_1x02_P5.08mm_Horizontal		Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+"R1	1	470				Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal		Resistor"
+"U1	1	L7805				Package_TO_SOT_THT:TO-220-3_Vertical	http://www.st.com/content/ccc/resource/technical/document/datasheet/41/4f/b3/b0/12/d4/47/88/CD00000444.pdf/files/CD00000444.pdf/jcr:content/translations/en.CD00000444.pdf	Positive 1.5A 35V Linear Regulator, Fixed Output 5V, TO-220/TO-263/TO-252"
